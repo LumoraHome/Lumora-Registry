@@ -1,5 +1,5 @@
 {
-    "plugins": [
+    "modules": [
         {
             "id": "lumora.example",
             "manifest": "https://raw.githubusercontent.com/LumoraHome/Lumora-Module-Template/refs/heads/main/manifest.json"
