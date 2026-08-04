@@ -1,6 +1,6 @@
 [
     {
-        "id": "lumora.example",
+        "id": "publisher.module",
         "manifest": "https://raw.githubusercontent.com/LumoraHome/Lumora-Module-Template/refs/heads/main/manifest.json"
     }
 ]
