@@ -1,8 +1,8 @@
 {
     "plugins": [
         {
-            "id": "owner.placeholder",
-            "manifest": "repoRawManifestUrl"
+            "id": "lumora.example",
+            "manifest": "https://raw.githubusercontent.com/LumoraHome/Lumora-Module-Template/refs/heads/main/manifest.json"
         }
     ]
 }
