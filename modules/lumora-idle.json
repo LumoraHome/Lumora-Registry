@@ -8,7 +8,27 @@
         "url": "https://github.com/LumoraHome"
     },
     "source_url": "https://github.com/LumoraHome/Lumora-Idle",
-    "latest_version": "0.0.0",
+    "latest_version": "0.0.1",
     "releases": [
+        {
+            "version": "0.0.1",
+            "changelog": "Test release, basic pygame setup.",
+            "source_url": "https://github.com/LumoraHome/Lumora-Idle/tree/v0.0.1",
+            "compatibility": {
+                "client_version": ">=0.1.0",
+                "required_capabilities": []
+            },
+            "capabilities": [],
+            "artifacts": [
+                {
+                    "target": {
+                        "os": null,
+                        "architecture": null
+                    },
+                    "url": "https://github.com/LumoraHome/Lumora-Idle/releases/download/v0.0.1/module.zip",
+                    "sha256": "af323b19f6fc667ad3babc418f4702249201ccf20dad7a99d1719153b6103785"
+                }
+            ]
+        }
     ]
 }
