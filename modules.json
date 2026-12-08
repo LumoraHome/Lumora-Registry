@@ -5,6 +5,6 @@
     },
     {
         "id": "LumoraHome.idle",
-        "manifest": "https://raw.githubusercontent.com/LumoraHome/Lumora-Registry/refs/heads/main/modules/lumora-idle.json"
+        "manifest": "https://raw.githubusercontent.com/LumoraHome/Lumora-Registry/refs/heads/main/modules/lumora-idle/lumora-idle.json"
     }
 ]
