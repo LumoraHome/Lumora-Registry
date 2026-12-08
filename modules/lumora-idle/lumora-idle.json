@@ -1,7 +1,7 @@
 {
     "id": "LumoraHome.idle",
     "name": "Lumora Idle",
-    "icon": "https://avatars.githubusercontent.com/u/293616238?s=200&v=4",
+    "icon": "https://raw.githubusercontent.com/LumoraHome/Lumora-Registry/refs/heads/main/modules/lumora-idle/Idle-Icon.svg",
     "description": "A module that displays an idle screen, when display is not in use.",
     "owner": {
         "name": "Lumora Home",
